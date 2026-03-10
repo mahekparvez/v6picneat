@@ -143,12 +143,12 @@ Copy `backend/.env.example` to `backend/.env` and add your real keys (never comm
 # Groq API
 GROQ_API_KEY=your_groq_api_key_here
 
-# Supabase - PicNEat Project (READY TO USE!)
+# Supabase - PicNEat Project
 SUPABASE_URL=your_supabase_url_here
 SUPABASE_KEY=your_supabase_anon_key_here
 
 # USDA FDC API
-USDA_API_KEY=OmWtLJasYTUq8U0bmGLrAbf0taNcpdeYLKj5cs0O
+USDA_API_KEY=your_usda_api_key_here
 ```
 
 ### **iOS (PicNEatAPI.swift)**
